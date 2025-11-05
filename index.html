@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material Bélico da Segunda Guerra</title>
+    <style>
+        /* CSS interno */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: antiquewhite;
+            color: black;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: rgb(49, 13, 8);
+            padding: 20px;
+            color: antiquewhite;
+        }
+
+        h1, h2, h3 {
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            background-color: rgb(49, 13, 8);
+            color: antiquewhite;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+            margin: 20px 0;
+        }
+
+        button:hover {
+            background-color: rgb(70, 20, 15);
+        }
+
+        .armas ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .armas li {
+            margin: 8px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Material Bélico</h1>
+        <p>Bem-vindo ao meu site!</p>
+    </header>
+
+    <main>
+        <section class="contato">
+            <h2>Primeiro Contato com JavaScript</h2>
+            <button onclick="boasvindas()">Clique aqui</button>
+        </section>
+
+        <section class="armas">
+            <h3>Exemplos de Material Bélico</h3>
+            <ul>
+                <li>Fuzis</li>
+                <li>Granadas</li>
+                <li>Armas de Artilharia</li>
+                <li>Veículos Blindados</li>
+            </ul>
+        </section>
+    </main>
+
+    <script>
+        // JavaScript interno
+        function boasvindas() {
+            let nome = prompt("Digite seu nome:");
+            if (nome) {
+                alert("Bem-vindo, " + nome + "! Venha conhecer os materiais bélicos da Segunda Guerra!");
+            } else {
+                alert("Bem-vindo! Venha conhecer os materiais bélicos da Segunda Guerra!");
+            }
+        }
+    </script>
+</body>
+</html>
